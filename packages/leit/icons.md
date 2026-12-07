@@ -1,6 +1,6 @@
 # Leit Icons
 
-Generated on 2026-12-07T00:39:19.628Z
+Generated on 2026-12-07T05:45:51.328Z
 
 ---
 
@@ -521,12 +521,14 @@ Generated on 2026-12-07T00:39:19.628Z
 | wifi.off | [/icons/wifi/wifi-off.svg](./icons/wifi/wifi-off.svg) | ![wifi.off](./icons/wifi/wifi-off.svg) |
 | wifi | [/icons/wifi/wifi.svg](./icons/wifi/wifi.svg) | ![wifi](./icons/wifi/wifi.svg) |
 | window.app | [/icons/window/window-app.svg](./icons/window/window-app.svg) | ![window.app](./icons/window/window-app.svg) |
+| window.inset.half.bottom | [/icons/window/window-inset-half-bottom.svg](./icons/window/window-inset-half-bottom.svg) | ![window.inset.half.bottom](./icons/window/window-inset-half-bottom.svg) |
 | window.inset.half.left.bottom | [/icons/window/window-inset-half-left-bottom.svg](./icons/window/window-inset-half-left-bottom.svg) | ![window.inset.half.left.bottom](./icons/window/window-inset-half-left-bottom.svg) |
 | window.inset.half.left.top | [/icons/window/window-inset-half-left-top.svg](./icons/window/window-inset-half-left-top.svg) | ![window.inset.half.left.top](./icons/window/window-inset-half-left-top.svg) |
 | window.inset.half.left | [/icons/window/window-inset-half-left.svg](./icons/window/window-inset-half-left.svg) | ![window.inset.half.left](./icons/window/window-inset-half-left.svg) |
 | window.inset.half.right.bottom | [/icons/window/window-inset-half-right-bottom.svg](./icons/window/window-inset-half-right-bottom.svg) | ![window.inset.half.right.bottom](./icons/window/window-inset-half-right-bottom.svg) |
 | window.inset.half.right.top | [/icons/window/window-inset-half-right-top.svg](./icons/window/window-inset-half-right-top.svg) | ![window.inset.half.right.top](./icons/window/window-inset-half-right-top.svg) |
 | window.inset.half.right | [/icons/window/window-inset-half-right.svg](./icons/window/window-inset-half-right.svg) | ![window.inset.half.right](./icons/window/window-inset-half-right.svg) |
+| window.inset.half.top | [/icons/window/window-inset-half-top.svg](./icons/window/window-inset-half-top.svg) | ![window.inset.half.top](./icons/window/window-inset-half-top.svg) |
 | window.inset.third.center.bottom | [/icons/window/window-inset-third-center-bottom.svg](./icons/window/window-inset-third-center-bottom.svg) | ![window.inset.third.center.bottom](./icons/window/window-inset-third-center-bottom.svg) |
 | window.inset.third.center.top | [/icons/window/window-inset-third-center-top.svg](./icons/window/window-inset-third-center-top.svg) | ![window.inset.third.center.top](./icons/window/window-inset-third-center-top.svg) |
 | window.inset.third.center | [/icons/window/window-inset-third-center.svg](./icons/window/window-inset-third-center.svg) | ![window.inset.third.center](./icons/window/window-inset-third-center.svg) |
