@@ -1,6 +1,6 @@
 # Leit Icons
 
-Generated on 2026-10-31T08:19:24.089Z
+Generated on 2026-12-07T00:39:19.628Z
 
 ---
 
@@ -430,6 +430,9 @@ Generated on 2026-10-31T08:19:24.089Z
 | regex | [/icons/regex.svg](./icons/regex.svg) | ![regex](./icons/regex.svg) |
 | reload.ccw | [/icons/reload/reload-ccw.svg](./icons/reload/reload-ccw.svg) | ![reload.ccw](./icons/reload/reload-ccw.svg) |
 | reload.cw | [/icons/reload/reload-cw.svg](./icons/reload/reload-cw.svg) | ![reload.cw](./icons/reload/reload-cw.svg) |
+| reorder.horizontal | [/icons/reorder/reorder-horizontal.svg](./icons/reorder/reorder-horizontal.svg) | ![reorder.horizontal](./icons/reorder/reorder-horizontal.svg) |
+| reorder.vertical | [/icons/reorder/reorder-vertical.svg](./icons/reorder/reorder-vertical.svg) | ![reorder.vertical](./icons/reorder/reorder-vertical.svg) |
+| reorder | [/icons/reorder/reorder.svg](./icons/reorder/reorder.svg) | ![reorder](./icons/reorder/reorder.svg) |
 | repository.clone | [/icons/repository/repository-clone.svg](./icons/repository/repository-clone.svg) | ![repository.clone](./icons/repository/repository-clone.svg) |
 | repository.contribute | [/icons/repository/repository-contribute.svg](./icons/repository/repository-contribute.svg) | ![repository.contribute](./icons/repository/repository-contribute.svg) |
 | repository | [/icons/repository/repository.svg](./icons/repository/repository.svg) | ![repository](./icons/repository/repository.svg) |
