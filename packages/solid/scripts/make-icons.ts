@@ -22,7 +22,7 @@ const makeComponent = (name: string, content: string) => {
         return acc.replaceAll(oldColor, newColor);
     }, content);
 
-    return `import { JSX } from "solid-js";
+    return `import { JSX } from "@solidjs/web";
 
 export default function ${componentName}(
     props: JSX.IntrinsicElements["svg"] & {
