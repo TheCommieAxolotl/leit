@@ -2,11 +2,10 @@
     "compilerOptions": {
         "composite": true,
         "jsx": "preserve",
-        "jsxImportSource": "solid-js",
+        "jsxImportSource": "@solidjs/web",
         "module": "esnext",
         "target": "esnext",
         "lib": ["esnext"],
-        "moduleResolution": "bundler",
-        "baseUrl": "."
+        "moduleResolution": "bundler"
     }
 }

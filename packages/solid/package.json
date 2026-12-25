@@ -1,6 +1,6 @@
 {
     "name": "leit-solid",
-    "version": "1.0.48",
+    "version": "1.0.49",
     "description": "Simple, minimal icons.",
     "author": "TheCommieAxolotl",
     "type": "module",
@@ -54,13 +54,16 @@
     },
     "packageManager": "pnpm@10.11.0",
     "devDependencies": {
+        "@solidjs/vite-plugin": "^3.0.1",
         "leit": "workspace:*",
         "tsx": "^4.20.3",
-        "vite": "^7.0.6",
-        "vite-plugin-dts": "^4.5.4",
-        "vite-plugin-solid": "^2.11.8"
+        "vite": "^8.4.6",
+        "vite-plugin-dts": "^4.5.4"
     },
     "peerDependencies": {
-        "solid-js": "^1.9.7"
+        "solid-js": "^2.0.6"
+    },
+    "optionalDependencies": {
+        "@solidjs/web": "^2.0.6"
     }
 }

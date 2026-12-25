@@ -1,6 +1,6 @@
 # Leit Icons
 
-Generated on 2026-12-22T12:26:39.630Z
+Generated on 2026-12-25T22:37:37.914Z
 
 ---
 
@@ -343,6 +343,7 @@ Generated on 2026-12-22T12:26:39.630Z
 | microphone.off | [/icons/microphone/microphone-off.svg](./icons/microphone/microphone-off.svg) | ![microphone.off](./icons/microphone/microphone-off.svg) |
 | microphone | [/icons/microphone/microphone.svg](./icons/microphone/microphone.svg) | ![microphone](./icons/microphone/microphone.svg) |
 | minus.circle | [/icons/minus/minus-circle.svg](./icons/minus/minus-circle.svg) | ![minus.circle](./icons/minus/minus-circle.svg) |
+| minus.diamond | [/icons/minus/minus-diamond.svg](./icons/minus/minus-diamond.svg) | ![minus.diamond](./icons/minus/minus-diamond.svg) |
 | minus.square | [/icons/minus/minus-square.svg](./icons/minus/minus-square.svg) | ![minus.square](./icons/minus/minus-square.svg) |
 | minus | [/icons/minus/minus.svg](./icons/minus/minus.svg) | ![minus](./icons/minus/minus.svg) |
 | moon | [/icons/moon.svg](./icons/moon.svg) | ![moon](./icons/moon.svg) |
@@ -410,6 +411,7 @@ Generated on 2026-12-22T12:26:39.630Z
 | play.fill | [/icons/play/play-fill.svg](./icons/play/play-fill.svg) | ![play.fill](./icons/play/play-fill.svg) |
 | play | [/icons/play/play.svg](./icons/play/play.svg) | ![play](./icons/play/play.svg) |
 | plus.circle | [/icons/plus/plus-circle.svg](./icons/plus/plus-circle.svg) | ![plus.circle](./icons/plus/plus-circle.svg) |
+| plus.diamond | [/icons/plus/plus-diamond.svg](./icons/plus/plus-diamond.svg) | ![plus.diamond](./icons/plus/plus-diamond.svg) |
 | plus.minus | [/icons/plus/plus-minus.svg](./icons/plus/plus-minus.svg) | ![plus.minus](./icons/plus/plus-minus.svg) |
 | plus.square | [/icons/plus/plus-square.svg](./icons/plus/plus-square.svg) | ![plus.square](./icons/plus/plus-square.svg) |
 | plus | [/icons/plus/plus.svg](./icons/plus/plus.svg) | ![plus](./icons/plus/plus.svg) |

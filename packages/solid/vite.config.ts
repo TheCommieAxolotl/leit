@@ -1,5 +1,5 @@
 import { defineConfig } from "vite";
-import solidPlugin from "vite-plugin-solid";
+import solidPlugin from "@solidjs/vite-plugin";
 import dts from "vite-plugin-dts";
 
 export default defineConfig({
@@ -17,11 +17,11 @@ export default defineConfig({
             fileName: (format) => `index.${format}.js`,
         },
         rollupOptions: {
-            external: ["solid-js", "solid-js/web"],
+            external: ["solid-js", "@solidjs/web"],
         },
     },
     esbuild: {
         jsx: "preserve",
-        jsxImportSource: "solid-js",
+        jsxImportSource: "@solidjs/web",
     },
 });
