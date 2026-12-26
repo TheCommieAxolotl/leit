@@ -1,6 +1,6 @@
 # Leit Icons
 
-Generated on 2026-12-25T22:37:37.914Z
+Generated on 2026-12-26T03:30:34.288Z
 
 ---
 
@@ -463,8 +463,12 @@ Generated on 2026-12-25T22:37:37.914Z
 | signal | [/icons/signal/signal.svg](./icons/signal/signal.svg) | ![signal](./icons/signal/signal.svg) |
 | signature | [/icons/signature.svg](./icons/signature.svg) | ![signature](./icons/signature.svg) |
 | skip.backwards.fill | [/icons/skip/skip-backwards-fill.svg](./icons/skip/skip-backwards-fill.svg) | ![skip.backwards.fill](./icons/skip/skip-backwards-fill.svg) |
+| skip.backwards.keyframe.fill | [/icons/skip/skip-backwards-keyframe-fill.svg](./icons/skip/skip-backwards-keyframe-fill.svg) | ![skip.backwards.keyframe.fill](./icons/skip/skip-backwards-keyframe-fill.svg) |
+| skip.backwards.keyframe | [/icons/skip/skip-backwards-keyframe.svg](./icons/skip/skip-backwards-keyframe.svg) | ![skip.backwards.keyframe](./icons/skip/skip-backwards-keyframe.svg) |
 | skip.backwards | [/icons/skip/skip-backwards.svg](./icons/skip/skip-backwards.svg) | ![skip.backwards](./icons/skip/skip-backwards.svg) |
 | skip.forward.fill | [/icons/skip/skip-forward-fill.svg](./icons/skip/skip-forward-fill.svg) | ![skip.forward.fill](./icons/skip/skip-forward-fill.svg) |
+| skip.forward.keyframe.fill | [/icons/skip/skip-forward-keyframe-fill.svg](./icons/skip/skip-forward-keyframe-fill.svg) | ![skip.forward.keyframe.fill](./icons/skip/skip-forward-keyframe-fill.svg) |
+| skip.forward.keyframe | [/icons/skip/skip-forward-keyframe.svg](./icons/skip/skip-forward-keyframe.svg) | ![skip.forward.keyframe](./icons/skip/skip-forward-keyframe.svg) |
 | skip.forward | [/icons/skip/skip-forward.svg](./icons/skip/skip-forward.svg) | ![skip.forward](./icons/skip/skip-forward.svg) |
 | slash.back.circle | [/icons/slash/slash-back-circle.svg](./icons/slash/slash-back-circle.svg) | ![slash.back.circle](./icons/slash/slash-back-circle.svg) |
 | slash.back.square | [/icons/slash/slash-back-square.svg](./icons/slash/slash-back-square.svg) | ![slash.back.square](./icons/slash/slash-back-square.svg) |
